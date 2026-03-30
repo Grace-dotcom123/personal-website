@@ -11,7 +11,7 @@ type FormData = {
   message: string;
 };
 
-export default function Contact({ personalInfo }: ContactProps) {
+export default function Contact({}: ContactProps) {
   const [formData, setFormData] = useState<FormData>({
     fullName: "",
     email: "",

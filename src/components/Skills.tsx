@@ -63,7 +63,7 @@ export default function Skills({ skillCategories }: SkillsProps) {
         </p>
 
         <div className="mt-12 space-y-12">
-          {skillCategories.map((category, categoryIndex) => (
+          {skillCategories.map((category) => (
             <div key={category.title}>
               <div className="mb-6 flex items-center gap-4">
                 <div className="h-[2px] w-10 bg-[#f7b11c]"></div>
@@ -73,7 +73,7 @@ export default function Skills({ skillCategories }: SkillsProps) {
               </div>
 
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-                {category.items.map((item, itemIndex) => {
+                {category.items.map((item) => {
                   const accent = false;
 
                   return (
